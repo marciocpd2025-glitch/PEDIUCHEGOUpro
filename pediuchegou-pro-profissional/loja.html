@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Cardápio</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<h1>Cardápio</h1>
+
+<div id="produtos"></div>
+
+<h2>Carrinho</h2>
+<div id="carrinho"></div>
+
+<h3>Tipo de pedido</h3>
+
+<select id="tipoPedido">
+<option value="entrega">Entrega</option>
+<option value="retirada">Retirada no local</option>
+</select>
+
+<div id="enderecoArea">
+
+<input id="nomeCliente" placeholder="Seu nome"><br>
+<input id="telefoneCliente" placeholder="Telefone"><br>
+<input id="enderecoCliente" placeholder="Endereço"><br>
+
+</div>
+
+<button onclick="finalizarPedido()">Enviar Pedido</button>
+
+<script src="assets/js/loja.js"></script>
+
+</body>
+</html>
